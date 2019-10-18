@@ -1,0 +1,2 @@
+I expect that my workflow will consist of feature definitions and implementations using angular's component/module/service system to it's fullest to effectively compartmentalize each feature property of the site to make debugging and feature addition easier and more streamlined. 
+I intend to use GitHub projects to keep track of goals, current pursuits, bugs, and design. I will likely use the GitHub wiki to document development, concrete features that are currently implemented and how to use them, as well as documenting potentially hidden features while in development.
