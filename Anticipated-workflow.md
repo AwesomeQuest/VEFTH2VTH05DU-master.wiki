@@ -3,4 +3,4 @@ I intend to use GitHub projects to keep track of goals, current pursuits, bugs, 
 
 I plan to insure development stability by properly segmenting a master git branch which will contain the most stable current version of the web-site that will be updated with only stable features. These features will be developed in a development branch which will be the most up-to-date but presumably unstable version of the web-site. If I wish to implement a potentially destructive feature I will create a new branch specifically for that feature and merge it with the development branch when it is ready.
 
-![](https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=644)
+![](https://wac-cdn.atlassian.com/dam/jcr:a9cea7b7-23c3-41a7-a4e0-affa053d9ea7/04%20(1).svg?cdnVersion=644)
